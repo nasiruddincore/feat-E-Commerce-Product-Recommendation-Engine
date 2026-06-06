@@ -1,0 +1,20 @@
+{
+    "cSpell.words": [
+        "Anker",
+        "OLED",
+        "Ultrabook",
+        "idcg",
+        "lambdarank",
+        "faiss",
+        "fastapi",
+        "uvicorn",
+        "pyarrow",
+        "dotenv",
+        "lightgbm",
+        "asfarray",
+        "Tfidf",
+        "vectorizer",
+        "ngram",
+        "toarray"
+    ]
+}
