@@ -1,4 +1,4 @@
-# E-Commerce Product Recommendation Engine
+# E-Commerce Product Recommendation Engine:
 
 An industry-grade, end-to-end recommendation system architecture combining graph networks and high-dimensional vector search for real-time item retrieval and predictive ranking.
 
